@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model files
+*.h5
+*.keras
+
+# Test images
+*.jpg
+*.png
+
+# TensorFlow datasets cache
+tensorflow_datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
